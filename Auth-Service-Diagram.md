@@ -1,0 +1,1 @@
+![AuthService Inheritance Structure](https://user-images.githubusercontent.com/25551945/96928345-68b81600-1486-11eb-8d3c-fbb83ab65c14.png)
